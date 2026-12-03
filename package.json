@@ -1,7 +1,7 @@
 {
    "name": "file_processor",
    "type": "module",
-   "version": "1.2.24",
+   "version": "1.2.25+p11700",
    "description": "A service to manage uploaded files.",
    "main": "app.js",
    "author": "Johnny Hausman",
